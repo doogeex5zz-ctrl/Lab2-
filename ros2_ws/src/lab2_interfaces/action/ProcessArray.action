@@ -1,0 +1,7 @@
+int32[] data
+---
+int32[] result
+bool succeeded
+---
+float32 progress
+string status
